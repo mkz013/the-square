@@ -1,0 +1,6 @@
+# requirements.txt
+fastapi
+uvicorn
+ccxt[async]
+pandas
+pandas-ta
